@@ -1,0 +1,5 @@
+"Strategy","Total_Return","Annual_Return","Annual_Volatility","Sharpe_Ratio","Max_Drawdown","Win_Rate"
+"Buy & Hold",61.13,4.99,33.25,0.15,63.54,51.24
+"SMA 50/200",-0.34,-0.04,22.73,-0.002,50.12,27.49
+"RSI (14)",103.59,7.53,25.91,0.291,63.54,26.89
+"MACD (12,26,9)",74.7,5.94,22.12,0.269,31.58,26.52
